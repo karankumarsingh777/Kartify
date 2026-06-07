@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartify - Basic Shopping Experience</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Free delivery above ₹499 | Best offers every day</span>
+      <a href="#products">Shop collection</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Kartify</a>
+      <div class="search-block">
+        <input id="search-input" type="search" placeholder="Search for products, brands and more" />
+        <button id="search-btn" type="button">Search</button>
+      </div>
+      <div class="header-actions">
+        <button id="cart-toggle-btn" class="action-btn"><span class="icon">🛒</span> Cart <span id="cart-count" class="badge">0</span></button>
+      </div>
+    </div>
+
+    <nav class="category-nav">
+      <div class="container category-list" id="category-list"></div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Big savings, everyday essentials</span>
+          <h1>Shop electronics, fashion, home goods and more at great prices.</h1>
+          <p>Simple layout, quick browsing, and interactive product cards built with HTML, CSS and JavaScript.</p>
+          <div class="hero-actions">
+            <button id="shop-now-btn" type="button">Shop Now</button>
+            <a href="#products" class="hero-link">Explore offers</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-image">
+            <img src="assets/aether_watch.png" alt="Featured product" />
+          </div>
+          <div class="hero-card-badge">Top Deal</div>
+          <h2>Summer essentials start at ₹299</h2>
+          <p>Fast delivery, easy browsing, and best price guarantee.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container section-header">
+        <div>
+          <h2>Featured products</h2>
+          <p id="product-count" class="section-meta">Showing 0 items</p>
+        </div>
+        <div class="sort-row">
+          <label for="sort-select">Sort by</label>
+          <select id="sort-select">
+            <option value="default">Recommended</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+      <div class="container product-grid" id="product-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <div>
+        <h3>Shopping Cart</h3>
+        <p id="cart-items-count">0 items</p>
+      </div>
+      <button id="close-cart-btn" class="close-drawer-btn" type="button">×</button>
+    </div>
+    <div class="cart-items" id="cart-items-list"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">₹0</strong>
+      </div>
+      <button id="checkout-btn" class="btn-primary" type="button">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal-overlay" id="checkout-overlay">
+    <div class="checkout-modal" id="checkout-modal">
+      <button id="checkout-close-btn" class="close-modal-btn" type="button">×</button>
+      <h3>Your Order</h3>
+      <div id="checkout-summary" class="checkout-summary"></div>
+      <div class="checkout-total">Total: <strong id="checkout-total">₹0</strong></div>
+      <button id="checkout-confirm-btn" class="btn-primary" type="button">Confirm Order</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>About Kartify</h3>
+        <p>A lightweight catalogue built from scratch to mimic a Flipkart-like shopping layout.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="#">Payments</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>support@kartify.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
